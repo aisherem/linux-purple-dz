@@ -1,0 +1,5 @@
+выполнить команды sudo apt edit-sources
+найти и удалить строку 
+deb http://security.ubuntu.com/ubuntu jammy-security universe
+сохранить файл
+
